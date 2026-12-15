@@ -1,10 +1,10 @@
-📝 Business Requirements Document (BRD)
-📊Customer & Lead Management CRM – BrightPath Training Institute
+# Business Requirements Document (BRD)
+## Customer & Lead Management CRM – BrightPath Training Institute
 
-ℹ️1. Document Information
+### 1. Document Information
 
 | Item | Details |
-
+|---|---|
 | Project Name | Customer & Lead Management CRM |
 | Organisation | BrightPath Training Institute |
 | CRM Platform | Zoho CRM |
@@ -13,7 +13,7 @@
 | Status | Draft |
 | Project Type | Practice Implementation |
 
-📓2. Project Overview
+### 2. Project Overview
 
 BrightPath Training Institute receives student enquiries through multiple channels, including its website, phone calls, email and social media.
 
@@ -23,7 +23,7 @@ The institute requires a centralised Customer Relationship Management (CRM) solu
 
 The proposed solution will be implemented using Zoho CRM.
 
-🔒3. Business Problem
+### 3. Business Problem
 
 The following business challenges have been identified:
 
@@ -34,7 +34,7 @@ The following business challenges have been identified:
 - Manual tracking makes it difficult to monitor counsellor performance.
 - There is limited visibility into enquiry conversion trends.
 
-✅4. Business Objectives
+### 4. Business Objectives
 
 The project aims to:
 
@@ -46,7 +46,7 @@ The project aims to:
 6. Provide management with reports on enquiries and conversions.
 7. Improve the visibility and consistency of the enquiry management process.
 
-🤵5. Stakeholders
+### 5. Stakeholders
 
 | Stakeholder | Responsibility |
 |---|---|
@@ -55,7 +55,7 @@ The project aims to:
 | Counsellor | Contacts students and manages follow-ups |
 | Prospective Student | Submits course enquiries |
 
-🏢6. Business Requirements
+### 6. Business Requirements
 
 | ID | Requirement | Priority |
 |---|---|---|
@@ -69,7 +69,7 @@ The project aims to:
 | BR-08 | The system should provide reports on enquiry and conversion performance. | Medium |
 | BR-09 | The system should support reassignment of enquiries when a counsellor is unavailable. | Medium |
 
-🗝️7. Proposed Business Process
+### 7. Proposed Business Process
 
 The proposed enquiry management process is:
 
@@ -84,7 +84,7 @@ The proposed enquiry management process is:
 9. Qualified enquiries proceed through the admission process.
 10. Management monitors the process using reports and dashboards.
 
-📏8. Business Rules
+### 8. Business Rules
 
 - Every enquiry should contain sufficient contact information for follow-up.
 - Every active enquiry should have an assigned owner.
@@ -94,7 +94,7 @@ The proposed enquiry management process is:
 - Overdue follow-ups should be visible to the responsible counsellor or manager.
 - Reassignment should be performed by an authorised user.
 
-✨9. Expected Business Benefits
+### 9. Expected Business Benefits
 
 - Centralised student enquiry management.
 - Improved enquiry ownership and accountability.
@@ -103,7 +103,7 @@ The proposed enquiry management process is:
 - Improved visibility into counsellor activities.
 - Easier monitoring of enquiry conversion performance.
 
-💫10. Project Scope
+### 10. Project Scope
 
 **In Scope**
 
@@ -126,7 +126,7 @@ The proposed enquiry management process is:
 
 These features may be considered in future project phases.
 
-💭11. Assumptions and Constraints
+### 11. Assumptions and Constraints
 
 - BrightPath Training Institute is a hypothetical organisation used for this practice project.
 - Zoho CRM will be used as the primary CRM platform.
@@ -134,7 +134,7 @@ These features may be considered in future project phases.
 - Actual counsellor assignment and automation capabilities will depend on the available Zoho CRM edition and configuration.
 - No real student personal information will be used in the demonstration.
 
-✔️12. Success Criteria
+### 12. Success Criteria
 
 The project will be considered functionally successful when:
 
@@ -146,7 +146,7 @@ The project will be considered functionally successful when:
 - Management can view relevant enquiry reports.
 - The complete workflow passes the defined functional test cases.
 
-📃13. Document Status
+### 13. Document Status
 
 **Status: Draft – Requirements identified, implementation in progress.**
 
